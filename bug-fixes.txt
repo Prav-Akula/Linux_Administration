@@ -1,6 +1,0 @@
-I'm learning Linux
-Linux is an Open source and free software
-It is faster than windows
-Linux is secure and less vulnerable to bugs
-Linux can be scalable in nature. Linux can be used for small embedded systems to large enterprise systems
-Linux can run for years without restarts.
