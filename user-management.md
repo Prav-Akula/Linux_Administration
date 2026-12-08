@@ -33,13 +33,15 @@ sudo chown root:developers /opt/application/logs
 sudo chmod 2750 /opt/application/logs
 The setgid bit ensures new files and directories inherit the directory's group.
 
-Step 6: Verify permissions.
-
+### Step 6: Verify permissions.
+```
 id developer1 
 ls -ld /opt/application/logs
-
+```
 ### Step 7: Configure secure access.
 
 For production environments, SSH key-based authentication is preferred over password-based remote access.
-### sudo sshd -t 
-### sudo systemctl status sshd
+```
+sudo sshd -t 
+sudo systemctl status sshd
+```
