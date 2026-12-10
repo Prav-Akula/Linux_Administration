@@ -1,19 +1,13 @@
 ### Day 3/7: Linux Administration- Service and Package Management
-```
-
 
 Package management is the process of installing, updating, and removing software packages. Service management involves starting, stopping, restarting, and monitoring the applications or background services running on a server.
-```
 
 
 ### Scenario:
-```
 You are setting up an Nginx web server on an AWS EC2 instance running RHEL 9. Nginx is required to serve the application's frontend, but it is not yet installed.
-```
 
-```
 Let's perform the setup.
-```
+
 ### 1. Check if Nginx is installed.
 
     rpm -q nginx
